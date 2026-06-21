@@ -1,0 +1,9 @@
+keys/private_key.pem
+keys/
+__pycache__/
+*.pyc
+.venv/
+venv/
+server/firmware/*.bin
+server/firmware/*.sig
+server/firmware/manifest.json
